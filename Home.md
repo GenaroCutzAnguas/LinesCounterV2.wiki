@@ -2,7 +2,7 @@
 
 ¡Bienvenido a **LinesCounter**! 🎉  
 
-Tu herramienta de confianza para contar **líneas lógicas, físicas, métodos y funciones** en proyectos de **Python** 🐍.  
+Tu herramienta de confianza para contar **líneas físicas, métodos y funciones** en proyectos de **Python** 🐍.  
 
 📌 En este repositorio encontrarás:  
 - 📖 **Documentación** completa sobre el uso de LinesCounter.  
